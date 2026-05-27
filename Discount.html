@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product discount</title>
+
+    <style>
+        button{
+            cursor: pointer;
+        }
+
+        #info{
+            display: inline-block;
+            padding: 2%;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            width: 25%;
+        }
+
+        .container{
+            text-align: center;
+            margin-top: 5%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="number" name="" id="amount" placeholder="Enter Your Purchase Amount.">
+        <button onclick="applyDiscount()">Apply Discount</button>
+        <br><br><br>
+        <div id="info"></div>
+    </div>
+
+    <script>
+        let customerName = prompt("Enter your good name : ");
+        function applyDiscount(){
+            let amount = Number(document.getElementById('amount').value);
+            let discount = 10;
+            let discountAmount = (amount * discount)/100;
+            let finalAmount = amount - discountAmount;
+
+            document.getElementById('info').innerHTML = `<h2>Customer Name : ${customerName}</h2>
+            <h3>Purchase Amount : ${amount}</h3>
+            <h3>Discount Amount : ${discountAmount}</h3>
+            <h3>=======================</h3>
+            <h3>Final Amount : ${finalAmount}</h3>
+            <h3>Thank You ${customerName} For Shopping Here.!! ✌</h3>`;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product card</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      #product-container{
+        /* width: 350px; */
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        margin: 4% auto;
+        display: flex;
+        width: 45%;
+        gap: 10%;
+      }
+
+      #product-Details{
+        align-content: center;
+      }
+
+      .bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      #product-container p {
+        margin: 12px 0;
+      }
+
+      button {
+        padding: 12px 24px;
+        border: 0;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        background-color: brown;
+      }
+
+      img {
+        width: 100%;
+        max-width: 300px;
+        object-fit: contain;
+      }
+
+      .info {
+        color: green;
+      }
+
+      .danger {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="product-container"></div>
+    <!-- <div id="product-container2"></div> -->
+
+    <script>
+      // product object
+      let product = {
+        name: "Wireless Mouse",
+        description: "Smooth and fast wireless mouse",
+        category: "Electronics",
+        price: 499,
+        stock: 10,
+        image:
+          "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTPT5-vYVRB2GNSuCmQXRXwyoj6eo4wAx3w77K3e0myyya75EZ9ABSAgDVKS4x662XWuTPoOXKf51b9HPw1P2la85wN2Xed-EEND9Zp0ZCDYuI5AKBw3Wy6ErMd_ljcqRm5jOTk_w&usqp=CAc",
+      };
+
+      let productContainer = document.getElementById("product-container");
+      // let productContainer2 = document.getElementById("product-container2");
+
+      let text =
+        product.stock > 0
+          ? `<span class="info">In Stock</span>`
+          : `<span class="danger">Out of Stock</span>`;
+
+      productContainer.innerHTML = `
+        <div id = "product.Image"> <img src = ${product.image} alt = ""> </div>               
+
+        <div id = "product-Details">       
+        <h3>${product.name}</h3>
+        <p>${product.description}</p>
+        <p>${product.category}</p>
+
+        <div class = "bottom">
+          <p>Price : Rs.${product.price}</p>
+          <span>${text}</span>
+         </div>
+
+        <button>Shop Now</button> </div> `;
+
+      // productContainer2.innerHTML = `
+      //   <div id = "product.Image"> <img src = ${product.image} alt = ""> </div>               
+
+      //   <div id = "product-Details">       
+      //   <h3>${product.name}</h3>
+      //   <p>${product.description}</p>
+      //   <p>${product.category}</p>
+
+      //   <div class = "bottom">
+      //     <p>Price : Rs.${product.price}</p>
+      //     <span>${text}</span>
+      //    </div>
+
+      //   <button>Shop Now</button> </div> `;
+    </script>
+  </body>
+</html>

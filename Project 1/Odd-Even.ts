@@ -1,0 +1,11 @@
+let num1 : number = 60;
+let ans;
+function oddeven() {
+    if (num1%2==0) {
+        console.log("Even number");
+    }
+    else {
+        console.log("Odd number");
+    }
+}
+oddeven();

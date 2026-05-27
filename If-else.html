@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-form">
+            <h2>login-form</h2>
+            <input type="email" name="" id="emailId" placeholder="Email.">
+            <input type="email" name="" id="password" placeholder="Password.">
+            <a href="#">Forgot password?</a><br>
+            <button onclick="loginUser()">Login</button>
+            <span>Create an account?<a href="#">Register</a></span>
+        </div>
+    </div>
+
+    <script>
+        function loginUser(){
+            let email = document.getElementById('emailId').value;
+            let password= document.getElementById('password').value;
+
+            if(email === "" || password === ""){
+                alert("All Field are required.!!")
+                return;
+            }
+
+            if(email === "ayushpala1155@gmail.com" && password === "1155"){
+                window.location.href = 'index.html';
+            }
+            else if(email === "admin@gmail.com" && password === "1133"){
+                window.location.href = 'admin.html';
+            }
+            else{
+                alert("Invalid email and password.!!");
+            }
+            
+        }
+    </script>
+</body>
+</html>

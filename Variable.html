@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable in javascript</title>
+</head>
+<body>
+
+    <h2>Javascript variables practice</h2>
+    <script>
+        // 1.global variables
+
+        // var - old method
+        var collegeName = "LJ University";
+        // var collegeName = "Swarrnim University";
+
+        //let - modern variable
+        let studentName = "Ayush Pala";
+        // let studentName = "Ayush Rameshkumar Pala";
+
+        // const - fixed value (cannot change)
+        const country = "India";
+
+        // 2.function
+
+        function greetUser(){
+            // local variable 
+            let city = "Ahemdabad";
+
+            // local constant
+            const teacherName = "Krish Tapodhan"
+
+            // output
+            document.write("<h3>Inside Function</h3>");
+            document.write("College : " + collegeName + "<br>");
+            document.write("Student : " + studentName + "<br>");
+            document.write("Country : " + country + "<br>");
+            document.write("City : " + city + "<br>");
+            document.write("Teacher : " + teacherName + "<br>");
+        }
+
+        // 3.call function
+        greetUser();
+
+        // 4.outside function
+        document.write("<h3>Outside Function</h3>");
+        document.write("Student : " + studentName + "<br>");
+        // document.write("College : " + collegeName + "<br>");
+        // document.write("City : " + city + "<br>");
+        // document.write("Teacher : " + teacherName + "<br>");
+
+
+    </script>
+</body>
+</html>
